@@ -96,3 +96,4 @@ Tillåten nedtid är 100 − 99,7 = 0,3 procent av 30 dagar.
 
 ## 4. Skillnad mot ett annat par
 
+Vi hade samma tre första egenskaper: Security, Safety och Reliability. Den största skillnaden var fjärdeplatsen, där den andra rangordningen valde Interaction capability (K4) eftersom 40 samtal per vecka är en stor belastning för en kundtjänst med sex anställda, medan jag behöll Functional suitability (K2) eftersom fel debitering skadar kunden ekonomiskt direkt och bryter mot prisreglerna P1 till P3. Skillnaden beror på att vi vägde belastningen på verksamheten olika mot skadan för den enskilda kunden.
